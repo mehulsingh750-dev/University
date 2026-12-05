@@ -9,4 +9,5 @@ Chapter 15
 	- A war fought between two or more sovereign states
 	- Do not include non-state actors 
 - Clausewitz Trinities
-	- 
+	- Dominating tendencies are:
+	- Passion, chance and reason
