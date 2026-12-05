@@ -11,6 +11,7 @@ Chapter 15
 - Clausewitz Trinities
 	- Dominating tendencies are:
 	- Passion, chance and reason
+	- Political leadership, armed forces and the people
 - Limited War
 	- A war fought for something less than political independence/ continued existence of the parties to the conflict
 - Total War
