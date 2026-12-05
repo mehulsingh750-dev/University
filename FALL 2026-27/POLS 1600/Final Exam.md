@@ -6,4 +6,5 @@ Chapter 15
 - Civil War
 	- A war fought inside a sovereign state over control of the state, or for the right to secede from the state
 - International War
-	- A war fought 
+	- A war fought between two or more sovereign states
+- 
