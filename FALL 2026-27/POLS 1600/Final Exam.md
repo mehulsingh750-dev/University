@@ -13,4 +13,6 @@ Chapter 15
 	- Passion, chance and reason
 - Limited War
 	- A war fought for something less than political independence/ continued existence of the parties to the conflict
-	- 
+- Total War
+	- A war fought FOR the political independence/ continued existence of one of the parties to conflict
+- 
