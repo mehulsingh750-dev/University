@@ -12,4 +12,5 @@ Chapter 15
 	- Dominating tendencies are:
 	- Passion, chance and reason
 - Limited War
-	- A war fought for something less than political independence/ continued existence of the parties to 
+	- A war fought for something less than political independence/ continued existence of the parties to the conflict
+	- 
