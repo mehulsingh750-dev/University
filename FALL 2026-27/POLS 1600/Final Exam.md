@@ -8,5 +8,5 @@ Chapter 15
 - International War
 	- A war fought between two or more sovereign states
 	- Do not include non-state actors 
-- Clauseswitz Trinities
+- Clausewitz Trinities
 	- 
