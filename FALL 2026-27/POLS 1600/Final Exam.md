@@ -19,4 +19,5 @@ Chapter 15
 - War is a continuation of politics with violence
 - Mass conscription became popular during the french revolution 
 	- They did it for free, in exchange for say in public affairs 
-- Ethnic identities did not align with national, caused many wars in e
+- Ethnic identities did not align with national, caused many wars in europe
+- 
