@@ -17,3 +17,4 @@ Chapter 15
 - Total War
 	- A war fought FOR the political independence/ continued existence of one of the parties to conflict
 - War is a continuation of politics with violence
+- 
