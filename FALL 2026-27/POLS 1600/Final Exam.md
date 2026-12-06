@@ -18,4 +18,5 @@ Chapter 15
 	- A war fought FOR the political independence/ continued existence of one of the parties to conflict
 - War is a continuation of politics with violence
 - Mass conscription became popular during the french revolution 
-	- They did it 
+	- They did it for free, in exchange for say in public affairs 
+- 
