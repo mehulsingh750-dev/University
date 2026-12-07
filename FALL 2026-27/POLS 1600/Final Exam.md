@@ -21,4 +21,6 @@ Chapter 15
 	- They did it for free, in exchange for say in public affairs 
 - Ethnic identities did not align with national, caused many wars in europe
 - Nuclear Weapons was one of the main reasons war outgrew the nation state
-- 
+- Nationalism and War have a symbolic relationship
+	- Nationalism --> More war
+	- More war --> Increased national feeling
