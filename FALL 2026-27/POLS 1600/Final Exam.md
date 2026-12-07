@@ -28,4 +28,5 @@ Chapter 15
 	- A dominant political system in Europe prior to the 17th century
 - Imperialism dominated colonies which had gained independence
 	- Colonial Armies became the armies of the free countries but held close ties with the original colonists
-	- Officers trained in europe 
+	- Officers trained in Europe for example
+- 
