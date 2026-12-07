@@ -24,3 +24,6 @@ Chapter 15
 - Nationalism and War have a symbolic relationship
 	- Nationalism --> More war
 	- More war --> Increased national feeling
+- Feudalism 
+	- A dominant political system in Europe prior to the 17th century
+- 
