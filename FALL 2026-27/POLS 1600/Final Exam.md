@@ -26,4 +26,4 @@ Chapter 15
 	- More war --> Increased national feeling
 - Feudalism 
 	- A dominant political system in Europe prior to the 17th century
-- 
+- Imperial
