@@ -26,4 +26,6 @@ Chapter 15
 	- More war --> Increased national feeling
 - Feudalism 
 	- A dominant political system in Europe prior to the 17th century
-- Imperial
+- Imperialism dominated colonies which had gained independence
+	- Colonial Armies became the armies of the free countries but held close ties with the original colonists
+	- Officers trained in europe 
