@@ -31,4 +31,8 @@ Chapter 15
 	- Officers trained in Europe for example
 - Non state actors directly attacking the West have become a staple of GWOT (Global War on Terror)
 Chapter 16
+- Kenneth Waltz Three Images of War
+	- Human Nature
+	- The State
+	- International System
 - 
