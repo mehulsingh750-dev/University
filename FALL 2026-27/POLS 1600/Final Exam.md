@@ -29,5 +29,5 @@ Chapter 15
 - Imperialism dominated colonies which had gained independence
 	- Colonial Armies became the armies of the free countries but held close ties with the original colonists
 	- Officers trained in Europe for example
-- Non state actors directly attacking the West have become a staple of GWOT
+- Non state actors directly attacking the West have become a staple of GWOT (Global War on Terror)
 - 
