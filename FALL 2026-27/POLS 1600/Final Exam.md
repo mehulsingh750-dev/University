@@ -39,4 +39,4 @@ Chapter 16
 	- Overall optimistic that the tendency toward conflict can be overcome
 - Human Security
 	- The physical and economic safety of people with the protection of their human rights
-	- 
+	- Rose in the 70's and 80's 
