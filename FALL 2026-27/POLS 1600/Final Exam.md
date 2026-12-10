@@ -51,4 +51,4 @@ Chapter 16
 	- More attention should be paid to global security 
 - With increasing challenges to globalization, there has been a slow return to geopolitics with rising tensions in Ukraine - Russia conflict
 - The "Rimland" (China and surrounding nations) are the greatest geopolitical threat to the United States
-- Russia-Chinese partnershi
+- Russia-Chinese partnership has been bolstered by the rise of China's **Belt and Road Initiative**, challeng
