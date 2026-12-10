@@ -38,4 +38,5 @@ Chapter 16
 - Idealist
 	- Overall optimistic that the tendency toward conflict can be overcome
 - Human Security
-	- The physical and economic safety of people
+	- The physical and economic safety of people with the protection of their human rights
+	- 
