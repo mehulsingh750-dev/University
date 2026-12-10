@@ -35,4 +35,6 @@ Chapter 16
 	- Human Nature
 	- The State
 	- International System
--  
+- Idealist
+	- Overall optimistic that the tendency toward conflict can be overcome
+	- 
