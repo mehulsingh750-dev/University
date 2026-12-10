@@ -48,4 +48,5 @@ Chapter 16
 	- Assumes both sides are acting defensively, negating the fact that either state may have aggressive intentions of its own 
 	- Realists see the security dilemma as an inescapable reality 
 - Societal Security
-	- M
+	- More attention should be paid to global security 
+- 
