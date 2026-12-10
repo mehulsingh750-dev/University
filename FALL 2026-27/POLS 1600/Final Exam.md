@@ -44,4 +44,5 @@ Chapter 16
 		- Widens the boundaries of security too much
 		- Ignores geopolitical changes
 - Security Dilemma
+	- Herz basically said that a states own worries about their security makes other states become insecure and respond
 	- 
