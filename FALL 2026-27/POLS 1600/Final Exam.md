@@ -61,4 +61,4 @@ Chapter 16
 Chapter 30
 - Terrorism
 	- Characterized by violence, often targets non-combatants
-	- 
+	- Some view terrorist attacks as 'legitimate' 
