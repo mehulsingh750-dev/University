@@ -58,4 +58,5 @@ Chapter 16
 - Globalization has had negative effects on international security
 	- Rise of populism fragmentation, identity politics, rapid social changes etc.
 	-  UNILATERALISM (state acting more independently) has been a consequence of globalization
-	- 
+Chapter 30
+- 
