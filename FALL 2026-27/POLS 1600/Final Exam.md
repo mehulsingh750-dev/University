@@ -37,4 +37,5 @@ Chapter 16
 	- International System
 - Idealist
 	- Overall optimistic that the tendency toward conflict can be overcome
-	- 
+- Human Security
+	- The physical and economic safety of people
