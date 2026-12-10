@@ -54,4 +54,5 @@ Chapter 16
 - Russia-Chinese partnership has been bolstered by the rise of China's **Belt and Road Initiative**, challenging the post-cold war liberal order.
 - Within the ongoing Israel-Gaza war, the dangers of escalation were exasperated when Israel attacked which consulate in early 2024?
 	- The Iranian Consulate in Syria
-- Taiwan is a member of the 'first island chain'
+- Taiwan is a member of the 'first island chain', meaning Chinese control is seen as a great risk to US interests 
+- 
