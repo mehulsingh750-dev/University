@@ -59,4 +59,5 @@ Chapter 16
 	- Rise of populism fragmentation, identity politics, rapid social changes etc.
 	-  UNILATERALISM (state acting more independently) has been a consequence of globalization
 Chapter 30
-- 
+- Terroism
+	- Characterized by violence, often targets non-combatants
