@@ -50,4 +50,5 @@ Chapter 16
 - Societal Security
 	- More attention should be paid to global security 
 - With increasing challenges to globalization, there has been a slow return to geopolitics with rising tensions in Ukraine - Russia conflict
-- The "Rimland" (China and surronding nations)
+- The "Rimland" (China and surrounding nations) are the greatest geopolitical threat to the United States
+- 
