@@ -47,3 +47,5 @@ Chapter 16
 	- Herz basically said that a states own worries about their security makes other states become insecure and respond
 	- Assumes both sides are acting defensively, negating the fact that either state may have aggressive intentions of its own 
 	- Realists see the security dilemma as an inescapable reality 
+- Societal Security
+	- M
