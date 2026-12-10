@@ -62,4 +62,4 @@ Chapter 30
 - Terrorism
 	- Characterized by violence, often targets non-combatants
 	- Some view terrorist attacks as legitimate with the excuse of the 'just war' tradition
-	- Realists believe it is completely illegitimate as terrorist groups aren't states 
+	- Realists believe it is completely illegitimate as terrorist groups aren't states, and states are the only actors who a
