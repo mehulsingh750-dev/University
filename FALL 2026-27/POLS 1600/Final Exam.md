@@ -57,4 +57,4 @@ Chapter 16
 - Taiwan is a member of the 'first island chain', meaning Chinese control is seen as a great risk to US interests 
 - Globalization has had negative effects on international security
 	- Rise of populism fragmentation, identity politics, rapid social changes etc.
--  
+	-  UNILATERISM has been a consequence of gl
