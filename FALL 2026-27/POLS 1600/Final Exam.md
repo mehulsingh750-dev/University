@@ -41,4 +41,6 @@ Chapter 16
 	- The physical and economic safety of people with the protection of their human rights
 	- Rose in the 70's and 80's 
 	- Human security is agreed to be a very contested concept 
+		- Widens the boundaries of security too much
+		- Ignores geopolitical changes
 	- 
