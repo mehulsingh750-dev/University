@@ -63,5 +63,5 @@ Chapter 30
 	- Characterized by violence, often targets non-combatants
 	- Some view terrorist attacks as legitimate with the excuse of the 'just war' tradition
 	- Realists believe it is completely illegitimate as terrorist groups aren't states, and states are the only actors who have a monopoly on the legitimate use of physical force
-	- Terrorism is usually not a good way to change the political landscape because they dont have the public support to invoke insurgence or a revolution
-	- Globalization has contributed to the rise of 
+	- Terrorism is usually not a good way to change the political landscape because they don't have the public support to invoke insurgence or a revolution
+	- Globalization has contributed to the rise of terrorism as the spread of information and technologies 
