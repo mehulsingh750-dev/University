@@ -68,4 +68,5 @@ Chapter 30
 	- Planes made skyjackings extremely popular as it offered them a high degree on mobility and the government usually met their release demands
 	- Televised news coverage also allowed terrorist groups to spread their message more effectively to a wider audience
 	- The 80's are referred to as the "decade of terrorism"
-	- Iranian 
+	- Iranian islamic revolution was 1975
+	- 
