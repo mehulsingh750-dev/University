@@ -100,4 +100,5 @@ Chapter 31
 	- Can be used for regular energy purposes or for WMD's
 - Latent nuclear capacity
 	- Country that has the means to make nuclear technology but chooses not to
-- Globaliz
+- Globalization has also legitimized the idea that a non state actor like a terrorist group could get their hands on nukes
+- 
