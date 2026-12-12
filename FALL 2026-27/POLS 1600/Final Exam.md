@@ -98,4 +98,6 @@ Chapter 31
 	- India, Pakistan, Israel, North Korea
 - Nuclear tech is dual use
 	- Can be used for regular energy purposes or for WMD's
-	- 
+- Latent nuclear capacity
+	- Country that has the means to make nuclear technology but chooses not to
+- Globaliz
