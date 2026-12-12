@@ -75,4 +75,5 @@ Chapter 30
 			- Violence is the only method of preserving traditions and values against a cultural tsunami of Western products and materialism
 			- Targets non combatants, non believers and muslims who dont follow the same line of thinking
 		- Economic Explanations 
-			- 
+			- Global north dominates global market
+			- Exploits the global south making no real way for them to be ec
