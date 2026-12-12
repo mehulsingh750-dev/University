@@ -69,4 +69,7 @@ Chapter 30
 	- Televised news coverage also allowed terrorist groups to spread their message more effectively to a wider audience
 	- The 80's are referred to as the "decade of terrorism"
 	- Iranian islamic revolution was 1975
-	- **Marxist Leninist transnational terrorism decreased by the 90s, but Islamic terrorism increased**
+	- Marxist Leninist transnational terrorism decreased by the 90s, but Islamic terrorism increased
+	- Explanations for islamic terrorism
+		- Cultural Explanations 
+			- 
