@@ -78,4 +78,6 @@ Chapter 30
 			- Global north dominates global market
 			- Exploits the global south making no real way for them to be economically independent
 			- Incites terrorism as people see it as the only way to make real change
+			- Mostly in poverty stricken areas
+		- Religious explanations
 			- 
