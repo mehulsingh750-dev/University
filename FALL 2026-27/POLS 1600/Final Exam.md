@@ -104,4 +104,6 @@ Chapter 31
 - ICBM's (land based) , SLBM's (submarine based), and MIRVS were all developed during the cold war 
 - Counterforce strategy: American nukes targeted Soviet nuclear and military assets
 - Counter value strategy: American nukes targeted Soviet cities with how industrial and social value
-- 
+- Extended deterrence: Threat of nuclear attack on ones ally
+- Nuclear Posture:
+	- 
