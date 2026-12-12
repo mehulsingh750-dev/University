@@ -107,4 +107,5 @@ Chapter 31
 - Extended deterrence: Threat of nuclear attack on ones ally
 - Nuclear Posture:
 	- Catalytic: Requires help from allies, does not deter attacks
-	- Assured Retaliation: Deter nucl
+	- Assured Retaliation: Deter nuclear attacks by guaranteeing retaliation
+	- Asymmetric Escalation: Rapidly escalates to use of nuclear attacks, succ
