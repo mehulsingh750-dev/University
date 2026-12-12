@@ -76,4 +76,6 @@ Chapter 30
 			- Targets non combatants, non believers and muslims who dont follow the same line of thinking
 		- Economic Explanations 
 			- Global north dominates global market
-			- Exploits the global south making no real way for them to be ec
+			- Exploits the global south making no real way for them to be economically independent
+			- Incites terrorism as people see it as the only way to make real change
+			- 
