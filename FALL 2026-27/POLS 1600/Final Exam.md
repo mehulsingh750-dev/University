@@ -109,4 +109,5 @@ Chapter 31
 	- Catalytic: Requires help from allies, does not deter attacks
 	- Assured Retaliation: Deter nuclear attacks by guaranteeing retaliation
 	- Asymmetric Escalation: Rapidly escalates to use of nuclear attacks, successful but raises concern on accidental use
-- Brok
+- Broken arrow
+	- Incidents that refer to accidental that involve nuclear weapons but do not involve risk of nuclear war 
