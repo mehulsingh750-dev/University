@@ -96,4 +96,6 @@ Chapter 31
 - 9 states posses nuclear weapons as of right now:
 	- Nuclear non-proliferation treaty: US, Russia, France, China, United Kingdom
 	- India, Pakistan, Israel, North Korea
-- 
+- Nuclear tech is dual use
+	- Can be used for regular energy purposes or for WMD's
+	- 
