@@ -82,4 +82,5 @@ Chapter 30
 		- Religious explanations
 			- Postmodern terrorism largely focuses on religion and promises of an afterlife
 			- Used to explain the jIhad which sees secularization/westernization as a threat to spiritual purity 
+			- The main goal for modern violent islamic extremism is obtaininng political power in order to conduct wide scale reform according to Sharia Law
 			- 
