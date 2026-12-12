@@ -110,5 +110,5 @@ Chapter 31
 	- Assured Retaliation: Deter nuclear attacks by guaranteeing retaliation
 	- Asymmetric Escalation: Rapidly escalates to use of nuclear attacks, successful but raises concern on accidental use
 - Broken arrow
-	- Incidents that refer to accidental that involve nuclear weapons but do not involve risk of nuclear war 
+	- Incidents that refer to accidents that involve nuclear weapons but do not involve risk of nuclear war 
 - 
