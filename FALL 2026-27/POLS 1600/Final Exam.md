@@ -80,4 +80,5 @@ Chapter 30
 			- Incites terrorism as people see it as the only way to make real change
 			- Mostly in poverty stricken areas
 		- Religious explanations
+			- Postmodern terrorism largely focuses on religion and promises of an afterlife
 			- 
