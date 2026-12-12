@@ -73,4 +73,4 @@ Chapter 30
 	- Explanations for islamic terrorism
 		- Cultural Explanations 
 			- Violence is the only method of preserving traditions and values against a cultural tsunami of Western products and materialism
-			- 
+			- Targets non combatants, non believers and muslims who dont follow the same line of ht
