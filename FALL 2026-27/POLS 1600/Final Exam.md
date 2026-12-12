@@ -72,4 +72,5 @@ Chapter 30
 	- Marxist Leninist transnational terrorism decreased by the 90s, but Islamic terrorism increased
 	- Explanations for islamic terrorism
 		- Cultural Explanations 
+			- Violence is the only method of preserving traditions and values against a cultural tsunami of Western products and materialism
 			- 
