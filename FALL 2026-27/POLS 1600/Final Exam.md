@@ -94,4 +94,6 @@ Chapter 30
 Chapter 31
 - WMD have had long term consequences for International peace and security
 - 9 states posses nuclear weapons as of right now:
-	- US, Russia, France, China, United Kingdom, India, Pakistan,
+	- Nuclear non-proliferation treaty: US, Russia, France, China, United Kingdom
+	- India, Pakistan, Israel, North Korea
+- 
