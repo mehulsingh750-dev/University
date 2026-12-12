@@ -84,4 +84,7 @@ Chapter 30
 			- Used to explain the jIhad which sees secularization/westernization as a threat to spiritual purity 
 			- The main goal for modern violent islamic extremism is obtaininng political power in order to conduct wide scale reform according to Sharia Law
 			- Samuel Huntington drew distinctions between a 'Western' and 'Islamic' world along the lines of race
-	- Proselytizing (Convincing one to change their religion to yours)
+	- Proselytizing
+		- Convincing one to change their religion to yours
+		- Has been supported by the creation of social media
+		- 
