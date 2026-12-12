@@ -111,4 +111,6 @@ Chapter 31
 	- Asymmetric Escalation: Rapidly escalates to use of nuclear attacks, successful but raises concern on accidental use
 - Broken arrow
 	- Incidents that refer to accidents that involve nuclear weapons but do not involve risk of nuclear war 
-- 
+- Nuclear Opacity
+	- Countries openness about owning nuclear weapons
+- Latent Nuclear c
