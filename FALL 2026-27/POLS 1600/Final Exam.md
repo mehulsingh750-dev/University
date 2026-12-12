@@ -101,4 +101,4 @@ Chapter 31
 - Latent nuclear capacity
 	- Country that has the means to make nuclear technology but chooses not to
 - Globalization has also legitimized the idea that a non state actor like a terrorist group could get their hands on nukes
-- ICBM's, SLBM's 
+- ICBM's (land based) , SLBM's (submarine based), and MIRVS were all developed during the cold war 
