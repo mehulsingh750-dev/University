@@ -92,4 +92,4 @@ Chapter 30
     - Mobility: movement of people and goods across borders quickly
     
 Chapter 31
-- 
+- WMD
