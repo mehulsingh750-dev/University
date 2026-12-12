@@ -81,4 +81,5 @@ Chapter 30
 			- Mostly in poverty stricken areas
 		- Religious explanations
 			- Postmodern terrorism largely focuses on religion and promises of an afterlife
+			- Used to explain the jIhad which sees secularization/westernization as a threat to spiritual purity 
 			- 
