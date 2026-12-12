@@ -91,3 +91,5 @@ Chapter 30
 	- Security: strong emphasis on digital security, surveillance, and counter-surveillance
     - Mobility: movement of people and goods across borders quickly
     
+Chapter 31
+- 
