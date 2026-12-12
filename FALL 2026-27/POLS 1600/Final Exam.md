@@ -87,4 +87,7 @@ Chapter 30
 	- Proselytizing
 		- Convincing one to change their religion to yours
 		- Has been supported by the creation of social media
-		- 
+	- Coordination: long-distance communications usually to coordinate attacks
+	- Security: strong emphasis on digital security, surveillance, and counter-surveillance
+    - Mobility: movement of people and goods across borders quickly
+    
