@@ -106,4 +106,5 @@ Chapter 31
 - Counter value strategy: American nukes targeted Soviet cities with how industrial and social value
 - Extended deterrence: Threat of nuclear attack on ones ally
 - Nuclear Posture:
-	- 
+	- Catalytic: Requires help from allies, does not deter attacks
+	- Assured Retaliation: Deter nucl
