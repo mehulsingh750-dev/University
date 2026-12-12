@@ -108,4 +108,5 @@ Chapter 31
 - Nuclear Posture:
 	- Catalytic: Requires help from allies, does not deter attacks
 	- Assured Retaliation: Deter nuclear attacks by guaranteeing retaliation
-	- Asymmetric Escalation: Rapidly escalates to use of nuclear attacks, succ
+	- Asymmetric Escalation: Rapidly escalates to use of nuclear attacks, successful but raises concern on accidental use
+- Brok
