@@ -142,3 +142,4 @@ Chapter 33
 - Scholars Perspectives
 	- Some scholars believe human rights are natural rights; humans possess them by simply existing
 	- Other scholars believe human rights are something a society adopts 
+- 
