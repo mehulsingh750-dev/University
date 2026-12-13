@@ -121,4 +121,8 @@ Chapter 31
 	- Belief that the possession of a single nuclear warhead is enough to deter warfare 
 - Stability - Instability Paradox
 	- Stability at the nuclear level of warfare will cause countries to launch lower level attacks in the belief that nuclear weapons will shield them from retaliation
-	- 
+- Horizontal Proliferation 
+	- Spread of nuclear weapons to new countries
+- Vertical Proliferation
+	- Increase in the size of nuclear disarmament 
+- 
