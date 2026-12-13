@@ -129,4 +129,7 @@ Chapter 31
 	- Signed in 1972
 Chapter 33
 - Universal Declaration of Human Rights
-	- 
+	- Adopted by the United Nations General Assembly on 10 December 1948
+- UN was created with the purpose of protecting human rights
+	- Outlawed Genocide
+- 
