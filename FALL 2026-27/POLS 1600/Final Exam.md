@@ -128,4 +128,5 @@ Chapter 31
 - SALT 1 (Strategic Arms Limitation treaty)
 	- Signed in 1972
 Chapter 33
-- 
+- Universal Declaration of Human Rights
+	- 
