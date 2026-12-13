@@ -137,4 +137,4 @@ Chapter 33
 	- Liberal individualism: every individual is entitled to the full and free exercise of human rights 
 	- Human rights are progressive, they move in a teleological direction meaning they are defined in terms of their end purpose
 - International covenant on Civil and Political Rights (ICCPR)
-	- 
+	- Organization made to protect citizens individual rig
