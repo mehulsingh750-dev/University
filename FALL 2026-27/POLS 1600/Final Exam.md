@@ -135,4 +135,4 @@ Chapter 33
 - Three central features to human rights within a liberal philosophical framework
 	- Human rights are universal
 	- Liberal individualism: every individual is entitled to the full and free exercise of human rights 
-	- Human rights are progessive 
+	- Human rights are progressive, they move in a teleological direction  
