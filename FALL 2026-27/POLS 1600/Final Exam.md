@@ -118,4 +118,6 @@ Chapter 31
 - Nuclear Taboo
 	- The idea that the general public have accepted that the use of nuclear weapons is unacceptable in warfare 
 - Existential Deference
-	- Belief that the possession of a single nuclear warhead is enough to deter 
+	- Belief that the possession of a single nuclear warhead is enough to deter warfare 
+- Stability - Instability Paradox
+	- Stability at the nuclear level of warfare will cause countries to launch lower le
