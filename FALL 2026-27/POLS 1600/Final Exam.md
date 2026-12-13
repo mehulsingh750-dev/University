@@ -117,4 +117,5 @@ Chapter 31
 	- The belief that all countries that were capable of developing nuclear weapons would eventually do so because of the obvious security benefits. 
 - Nuclear Taboo
 	- The idea that the general public have accepted that the use of nuclear weapons is unacceptable in warfare 
-	- 
+- Existential Deference
+	- Belief that the possession of a single nuclear warhead is enough to deter 
