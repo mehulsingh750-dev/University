@@ -134,4 +134,5 @@ Chapter 33
 	- Outlawed Genocide
 - Three central features to human rights within a liberal philosophical framework
 	- Human rights are universal
-	- Liberal individualism
+	- Liberal individualism: every individual is entitled to the full and free exercise of human rights 
+	- Human rights are progessive 
