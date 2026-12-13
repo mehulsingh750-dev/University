@@ -113,4 +113,5 @@ Chapter 31
 	- Incidents that refer to accidents that involve nuclear weapons but do not involve risk of nuclear war 
 - Nuclear Opacity
 	- Countries openness about owning nuclear weapons
-- 
+- Technological Determinism
+	- 
