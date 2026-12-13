@@ -120,4 +120,5 @@ Chapter 31
 - Existential Deference
 	- Belief that the possession of a single nuclear warhead is enough to deter warfare 
 - Stability - Instability Paradox
-	- Stability at the nuclear level of warfare will cause countries to launch lower le
+	- Stability at the nuclear level of warfare will cause countries to launch lower level attacks in the belief that nuclear weapons will shield them from retaliation
+	- 
