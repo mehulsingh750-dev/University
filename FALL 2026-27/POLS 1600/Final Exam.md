@@ -146,4 +146,5 @@ Chapter 33
 	- Apartheid in South Africa gave rise to it
 - Which Article of the European Convention on Human Rights (ECHR) encompasses the right to freedom of religion?
 	- Article 9
-	- 
+Chapter 27
+- 
