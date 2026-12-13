@@ -127,3 +127,5 @@ Chapter 31
 	- Increase in the size of nuclear disarmament 
 - SALT 1 (Strategic Arms Limitation treaty)
 	- Signed in 1972
+Chapter 33
+- 
