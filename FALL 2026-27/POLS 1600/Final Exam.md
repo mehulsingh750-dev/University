@@ -132,4 +132,6 @@ Chapter 33
 	- Adopted by the United Nations General Assembly on 10 December 1948
 - UN was created with the purpose of protecting human rights
 	- Outlawed Genocide
-- 
+- Three central features to human rights within a liberal philosophical framework
+	- Human rights are universal
+	- Liberal individualism
