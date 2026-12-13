@@ -142,4 +142,8 @@ Chapter 33
 - Scholars Perspectives
 	- Some scholars believe human rights are natural rights; humans possess them by simply existing
 	- Other scholars believe human rights are something a society adopts 
-- 
+- Truth and Reconciliation Commission
+	- Apartheid in South Africa gave rise to it
+- Which Article of the European Convention on Human Rights (ECHR) encompasses the right to freedom of religion?
+	- Article 9
+	- 
