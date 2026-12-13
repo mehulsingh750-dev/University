@@ -114,4 +114,6 @@ Chapter 31
 - Nuclear Opacity
 	- Countries openness about owning nuclear weapons
 - Technological Determinism
-	- 
+	- The belief that all countries that were capable of developing nuclear weapons would eventually do so because of the obvious security benefits. 
+- Nuclear Taboo
+	- The idea that the gene
