@@ -139,5 +139,6 @@ Chapter 33
 - International covenant on Civil and Political Rights (ICCPR)
 	- Organization made to protect citizens individual rights 
 - NGO's play an important role in the protection of human rights 
-- Scholars Perspecrives
-	- Some scholars belive human rights are na
+- Scholars Perspectives
+	- Some scholars believe human rights are natural rights; humans possess them by simply existing
+	- Other scholars believe human rights are something a society adopts 
