@@ -125,4 +125,5 @@ Chapter 31
 	- Spread of nuclear weapons to new countries
 - Vertical Proliferation
 	- Increase in the size of nuclear disarmament 
-- 
+- SALT 1 (Strategic Arms Limitation treaty)
+	- Signed in 1972
