@@ -138,4 +138,6 @@ Chapter 33
 	- Human rights are progressive, they move in a teleological direction meaning they are defined in terms of their end purpose
 - International covenant on Civil and Political Rights (ICCPR)
 	- Organization made to protect citizens individual rights 
-- NGO's play an importatn 
+- NGO's play an important role in the protection of human rights 
+- Scholars Perspecrives
+	- Some scholars belive human rights are na
